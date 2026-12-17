@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-12-17T17:38:38.232Z",
+  "generatedAt": "2026-12-17T21:46:25.188Z",
   "items": [
+    {
+      "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
+      "link": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency",
+      "pubDate": "Thu, 17 Dec 2026 14:04:18 -0500",
+      "source": "NPR News",
+      "category": "News",
+      "thumbnail": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7004x5253+188+0/resize/7004x5253!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8f%2F42%2F4fb7be46477bb21ac706578a0162%2Fgettyimages-2309664444.jpg"
+    },
+    {
+      "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
+      "link": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
+      "pubDate": "Thu, 17 Dec 2026 13:25:13 -0500",
+      "source": "NPR News",
+      "category": "News",
+      "thumbnail": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8152x5435+0+0/resize/8152x5435!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F29%2Fbf%2F141b3dcb470eb7b9920d3fd9afa9%2Fgettyimages-2309670273.jpg"
+    },
     {
       "title": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
       "link": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows",
@@ -48,22 +64,6 @@
       "source": "NPR News",
       "category": "News",
       "thumbnail": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2492x1662+0+0/resize/2492x1662!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa2%2F04%2F3713880e4f40996e693dd611c6bb%2Fmf-speedwalkingsoccer12.jpg"
-    },
-    {
-      "title": "The 'China Shock' led to mass layoffs in the 2000s. How can the U.S. better prepare for AI?",
-      "link": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai",
-      "pubDate": "Thu, 17 Dec 2026 05:00:00 -0500",
-      "source": "NPR News",
-      "category": "News",
-      "thumbnail": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5709x3640+0+0/resize/5709x3640!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fac%2Ff7%2Ffed4037a4fc1bca589c307dd099d%2Fgettyimages-1230808048.jpg"
-    },
-    {
-      "title": "WATCH LIVE: Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
-      "link": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
-      "pubDate": "Thu, 17 Dec 2026 05:00:00 -0500",
-      "source": "NPR News",
-      "category": "News",
-      "thumbnail": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F51%2F5d%2Fd4f5c74e4bc787cb9d70349f9bc3%2Fgettyimages-2296632513.jpg"
     },
     {
       "title": "Northern Coalsack Nebula",
@@ -130,6 +130,27 @@
       "thumbnail": "https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png?w=2048"
     },
     {
+      "title": "<em>Science</em>’s 2026 Breakthrough of the Year: AI transforms math",
+      "link": "https://www.science.org/content/article/breakthrough-2026",
+      "source": "Science (AAAS)",
+      "category": "Science",
+      "thumbnail": null
+    },
+    {
+      "title": "U.S. company moves to fix sickle cell disease mutations directly in patients",
+      "link": "https://www.science.org/content/article/u-s-company-moves-fix-sickle-cell-disease-mutations-directly-patients",
+      "source": "Science (AAAS)",
+      "category": "Science",
+      "thumbnail": null
+    },
+    {
+      "title": "Meet the scientists checking the health claims for RFK’s favorite peptides",
+      "link": "https://www.science.org/content/article/meet-scientists-checking-health-claims-rfk-s-favorite-peptides",
+      "source": "Science (AAAS)",
+      "category": "Science",
+      "thumbnail": null
+    },
+    {
       "title": "Ancient Peruvians built big to withstand—and benefit from—El Niño",
       "link": "https://www.science.org/content/article/ancient-peruvians-built-big-withstand-and-benefit-el-niño",
       "source": "Science (AAAS)",
@@ -165,27 +186,6 @@
       "thumbnail": null
     },
     {
-      "title": "In China, a neuroscientist is on a quest to spot dyslexia early",
-      "link": "https://www.science.org/content/article/china-neuroscientist-quest-spot-dyslexia-early",
-      "source": "Science (AAAS)",
-      "category": "Science",
-      "thumbnail": null
-    },
-    {
-      "title": "Neural mechanism for hot flashes pinned down in mouse study",
-      "link": "https://www.science.org/content/article/neural-mechanism-hot-flashes-pinned-down-mouse-study",
-      "source": "Science (AAAS)",
-      "category": "Science",
-      "thumbnail": null
-    },
-    {
-      "title": "After AI backlash, a U.K. funder returned to human reviewers—and got very different results",
-      "link": "https://www.science.org/content/article/after-ai-backlash-u-k-funder-returned-human-reviewers-and-got-very-different-results",
-      "source": "Science (AAAS)",
-      "category": "Science",
-      "thumbnail": null
-    },
-    {
       "title": "Peptide cuts weight and appetite — without side effects of GLP-1 drugs",
       "link": "https://www.nature.com/articles/d41586-026-04072-1",
       "pubDate": "2026-12-17T00:00:00.000Z",
@@ -194,8 +194,32 @@
       "thumbnail": null
     },
     {
+      "title": "Naked mole rats can breathe through their skin",
+      "link": "https://www.nature.com/articles/d41586-026-04132-6",
+      "pubDate": "2026-12-17T00:00:00.000Z",
+      "source": "Nature",
+      "category": "Science",
+      "thumbnail": null
+    },
+    {
+      "title": "No oxygen? No problem! Simplifying the synthesis of anaerobic proteins",
+      "link": "https://www.nature.com/articles/d41586-026-04022-x",
+      "pubDate": "2026-12-17T00:00:00.000Z",
+      "source": "Nature",
+      "category": "Science",
+      "thumbnail": null
+    },
+    {
       "title": "What does Jason Arday’s death mean for sociology?",
       "link": "https://www.nature.com/articles/d41586-026-03873-8",
+      "pubDate": "2026-12-17T00:00:00.000Z",
+      "source": "Nature",
+      "category": "Science",
+      "thumbnail": null
+    },
+    {
+      "title": "Scientists vow to protect academic freedom after far-right win in Germany",
+      "link": "https://www.nature.com/articles/d41586-026-04053-4",
       "pubDate": "2026-12-17T00:00:00.000Z",
       "source": "Nature",
       "category": "Science",
@@ -218,40 +242,16 @@
       "thumbnail": null
     },
     {
-      "title": "Retinas, robots and rainforests: experts explain a year of remarkable science",
-      "link": "https://www.nature.com/articles/d41586-026-03860-z",
+      "title": "This Moon rock could be long-sought piece of lunar mantle",
+      "link": "https://www.nature.com/articles/d41586-026-04158-w",
       "pubDate": "2026-12-17T00:00:00.000Z",
-      "source": "Nature",
-      "category": "Science",
-      "thumbnail": null
-    },
-    {
-      "title": "Descriptor-guided coordination engineering for perovskite–CIGS tandems",
-      "link": "https://www.nature.com/articles/s41586-026-11536-x",
-      "pubDate": "2026-12-17T00:00:00.000Z",
-      "source": "Nature",
-      "category": "Science",
-      "thumbnail": null
-    },
-    {
-      "title": "AI flags hundreds of papers with data seemingly created by random number generators",
-      "link": "https://www.nature.com/articles/d41586-026-04116-6",
-      "pubDate": "2026-12-17T00:00:00.000Z",
-      "source": "Nature",
-      "category": "Science",
-      "thumbnail": null
-    },
-    {
-      "title": "Light from a lonely planet hints at a trio of exomoons",
-      "link": "https://www.nature.com/articles/d41586-026-04075-y",
-      "pubDate": "2026-12-16T00:00:00.000Z",
       "source": "Nature",
       "category": "Science",
       "thumbnail": null
     },
     {
       "title": "Relationship between the oral microbiome and HPV infection revealed through population-scale analysis",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43203089/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261217123836&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43203089/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261217164623&v=2.20.2",
       "pubDate": "Thu, 17 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: oral microbiome",
       "category": "Microbiome",
@@ -259,7 +259,7 @@
     },
     {
       "title": "Targeted multispecies probiotic for proton pump inhibitor-associated gastrointestinal symptoms and gut microbiome oralization: in vitro screening and a single-arm clinical proof-of-concept study",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43202982/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261217123836&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43202982/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261217164623&v=2.20.2",
       "pubDate": "Thu, 17 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: oral microbiome",
       "category": "Microbiome",
@@ -267,7 +267,7 @@
     },
     {
       "title": "Salivary Bacterial Signals of Objective Halitosis and Oral Gas Burden",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43202656/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261217123836&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43202656/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261217164623&v=2.20.2",
       "pubDate": "Thu, 17 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: oral microbiome",
       "category": "Microbiome",
@@ -275,7 +275,7 @@
     },
     {
       "title": "Genomic, Antimicrobial Susceptibility, and 90-Day Oral Toxicity Basis for the Safety of a Soil-Derived, Heat-Killed Mycolicibacterium sp., KGA-10, as a Novel Ingredient",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43202012/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261217123836&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43202012/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261217164623&v=2.20.2",
       "pubDate": "Thu, 17 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: oral microbiome",
       "category": "Microbiome",
@@ -283,7 +283,7 @@
     },
     {
       "title": "Engineered probiotics attenuate metabolic dysfunction in diet-induced obesity through tri-agonist delivery and gut-brain-microbiota axis modulation",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43201572/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261217123836&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43201572/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261217164623&v=2.20.2",
       "pubDate": "Thu, 17 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: oral microbiome",
       "category": "Microbiome",
@@ -291,7 +291,7 @@
     },
     {
       "title": "Targeting the oral-gut microbiota-immune axis in inflammatory bowel disease: probiotics, prebiotics, synbiotics, and postbiotics",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43201508/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261217123836&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43201508/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261217164623&v=2.20.2",
       "pubDate": "Thu, 17 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: oral microbiome",
       "category": "Microbiome",
@@ -299,7 +299,7 @@
     },
     {
       "title": "Immunoregulatory Copper-Loaded Broccoli-Derived Carbon Dots for Inflammatory Bowel Disease Therapy by Restoring Mitochondrial Homeostasis and Remodeling Gut Microbiota",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43201498/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261217123836&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43201498/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261217164623&v=2.20.2",
       "pubDate": "Thu, 17 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: oral microbiome",
       "category": "Microbiome",
@@ -307,7 +307,7 @@
     },
     {
       "title": "Polygonatum sibiricum polysaccharides ameliorate cognitive impairment in D-galactose-induced aging mice: associations with neuroinflammation and the microbiome-gut-brain axis",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43201401/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261217123836&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43201401/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261217164623&v=2.20.2",
       "pubDate": "Thu, 17 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: oral microbiome",
       "category": "Microbiome",
@@ -315,7 +315,7 @@
     },
     {
       "title": "Effect of Short-term Intranasal Corticosteroid Therapy on Nasal Bacterial Flora in Patients with Allergic Rhinitis: A Prospective Comparative Study",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43185070/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261217123836&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43185070/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261217164623&v=2.20.2",
       "pubDate": "Mon, 14 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: nasal microbiome",
       "category": "Microbiome",
@@ -323,7 +323,7 @@
     },
     {
       "title": "<em>Lactobacillus acidophilus</em> alleviates allergic rhinitis by restoring Th1/Th2 balance and inhibiting mast cell degranulation",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43183492/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261217123836&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43183492/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261217164623&v=2.20.2",
       "pubDate": "Mon, 14 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: nasal microbiome",
       "category": "Microbiome",
@@ -331,7 +331,7 @@
     },
     {
       "title": "Sensory performance and microbial ecology: olfaction and the nasal microbiome in West Papua",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43181687/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261217123836&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43181687/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261217164623&v=2.20.2",
       "pubDate": "Sun, 13 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: nasal microbiome",
       "category": "Microbiome",
@@ -339,7 +339,7 @@
     },
     {
       "title": "Integrated analysis of the nasal microbiome and host transcriptome uncovers host-microbe associations across asthma and asthma medications",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43178260/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261217123836&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43178260/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261217164623&v=2.20.2",
       "pubDate": "Sat, 12 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: nasal microbiome",
       "category": "Microbiome",
@@ -347,7 +347,7 @@
     },
     {
       "title": "Associations of Lactobacillus helveticus PP0208 and Its Derivatives with Allergic Rhinitis-Related Phenotypes, Immune Parameters, and Gut Microbiota in OVA-Challenged Mice",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43176032/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261217123836&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43176032/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261217164623&v=2.20.2",
       "pubDate": "Sat, 12 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: nasal microbiome",
       "category": "Microbiome",
@@ -355,7 +355,7 @@
     },
     {
       "title": "Examining the Obesity-Chronic Rhinosinusitis Axis: Associations, Mechanisms, and Impact of Weight Loss",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43175130/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261217123836&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43175130/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261217164623&v=2.20.2",
       "pubDate": "Sat, 12 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: nasal microbiome",
       "category": "Microbiome",
@@ -363,7 +363,7 @@
     },
     {
       "title": "Northern elephant seal gammaherpesviruses and anelloviruses share an evolutionary history with other phocid and otariid viruses",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43171945/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261217123836&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43171945/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261217164623&v=2.20.2",
       "pubDate": "Fri, 11 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: nasal microbiome",
       "category": "Microbiome",
@@ -371,9 +371,17 @@
     },
     {
       "title": "The Sinonasal-Brain Axis in Aging: Associations of Olfactory Dysfunction, Nasal Microbiome, and Sinonasal Function with Cognitive and Neuropsychiatric Outcomes: A Narrative Review",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43170625/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261217123836&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43170625/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261217164623&v=2.20.2",
       "pubDate": "Fri, 11 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: nasal microbiome",
+      "category": "Microbiome",
+      "thumbnail": null
+    },
+    {
+      "title": "Publisher Correction: Prophylactic administration of broadly neutralizing antibody VRC01 selects for rare HIV escape mutants after infection in Antibody-Mediated Prevention trials",
+      "link": "https://www.nature.com/articles/s41564-026-02600-3",
+      "pubDate": "2026-12-17T00:00:00.000Z",
+      "source": "Nature Microbiology",
       "category": "Microbiome",
       "thumbnail": null
     },
@@ -432,21 +440,13 @@
       "source": "Nature Microbiology",
       "category": "Microbiome",
       "thumbnail": null
-    },
-    {
-      "title": "Mapping unsolved lipidomes accelerates lipid discovery in major bacterial pathogens",
-      "link": "https://www.nature.com/articles/s41564-026-02525-x",
-      "pubDate": "2026-11-25T00:00:00.000Z",
-      "source": "Nature Microbiology",
-      "category": "Microbiome",
-      "thumbnail": null
     }
   ],
   "weather": {
     "location": "Madison, WI",
     "periods": [
       {
-        "name": "Today",
+        "name": "This Afternoon",
         "temperature": 34,
         "temperatureUnit": "F",
         "shortForecast": "Scattered Snow Showers",
