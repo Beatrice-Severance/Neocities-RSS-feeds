@@ -1,6 +1,54 @@
 {
-  "generatedAt": "2026-12-16T19:16:17.332Z",
+  "generatedAt": "2026-12-17T01:42:25.637Z",
   "items": [
+    {
+      "title": "A Trump order led to an English-only federal voter registration form and a lawsuit",
+      "link": "https://www.npr.org/2026/12/16/nx-s1-6080202/federal-voter-registration-form-multilingual-support",
+      "pubDate": "Wed, 16 Dec 2026 17:57:06 -0500",
+      "source": "NPR News",
+      "category": "News",
+      "thumbnail": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7139x4760+0+0/resize/7139x4760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7a%2F21%2F73a9fa3a461ba29b21c5aa18d2e9%2Fap24310816226718.jpg"
+    },
+    {
+      "title": "Rep. Henry Cuellar, who Trump pardoned, may now be facing a censure in the House",
+      "link": "https://www.npr.org/2026/12/16/nx-s1-6081614/henry-cuellar-house-ethics-committee",
+      "pubDate": "Wed, 16 Dec 2026 17:52:15 -0500",
+      "source": "NPR News",
+      "category": "News",
+      "thumbnail": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7560x5043+0+0/resize/7560x5043!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd9%2F2e%2F5056be2740cb80eeaf497ca8c061%2Fgettyimages-2283286829.jpg"
+    },
+    {
+      "title": "Q was deported before she could apply for asylum. Months later, she was fatally beaten",
+      "link": "https://www.npr.org/2026/12/16/nx-s1-6072462/q-was-deported-before-she-could-apply-for-asylum-months-later-she-was-fatally-beaten",
+      "pubDate": "Wed, 16 Dec 2026 17:38:59 -0500",
+      "source": "NPR News",
+      "category": "News",
+      "thumbnail": null
+    },
+    {
+      "title": "Google says it will let schools turn off its AI features following a $1B settlement",
+      "link": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
+      "pubDate": "Wed, 16 Dec 2026 17:01:42 -0500",
+      "source": "NPR News",
+      "category": "News",
+      "thumbnail": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3487x2325+0+0/resize/3487x2325!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8c%2F49%2F533a096b42549d7900f87e89d8df%2Fap26350633032865.jpg"
+    },
+    {
+      "title": "Supreme Court to hear Trump's appeal of E. Jean Carroll defamation verdict",
+      "link": "https://www.npr.org/2026/12/16/nx-s1-6081351/e-jean-carroll-trump-defamation-supreme-court",
+      "pubDate": "Wed, 16 Dec 2026 16:52:47 -0500",
+      "source": "NPR News",
+      "category": "News",
+      "thumbnail": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3444x2296+0+0/resize/3444x2296!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd4%2F78%2F984e87254c9da9b771bf281124e9%2Fap26119672196154.jpg"
+    },
+    {
+      "title": "'Morning Edition' hosts revisit their favorite interviews of 2026",
+      "link": "https://www.npr.org/2026/12/16/g-s1-159699/morning-edition-favorite-interviews-2026",
+      "pubDate": "Wed, 16 Dec 2026 15:51:51 -0500",
+      "source": "NPR News",
+      "category": "News",
+      "thumbnail": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2000+0+0/resize/3000x2000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F63%2Fb3%2F0e37deff4fc59a0dd1093bba7a26%2Fnaza-raye-diptych.jpg"
+    },
     {
       "title": "A blue 5-gallon bucket went viral over the weekend. Yep, a bucket",
       "link": "https://www.npr.org/2026/12/16/nx-s1-6079958/bucket-viral-bluesky-multipail",
@@ -18,52 +66,28 @@
       "thumbnail": null
     },
     {
-      "title": "A new maternity billing system starts Jan. 1 and it's no bundle of joy",
-      "link": "https://www.npr.org/2026/12/16/nx-s1-6072178/health-insurance-pregnancy-birth-costs-affordability",
-      "pubDate": "Wed, 16 Dec 2026 11:32:04 -0500",
-      "source": "NPR News",
-      "category": "News",
-      "thumbnail": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4320x2711+0+0/resize/4320x2711!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe9%2F02%2Ffac6f14e4563a5ca157faef18ee5%2Fgettyimages-900080892.jpg"
+      "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
+      "link": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
+      "pubDate": "Wed, 16 Dec 2026 23:03:19 +0000",
+      "source": "NASA",
+      "category": "Science",
+      "thumbnail": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseverance_Mars2020_blog_infographic_12-07-2026-jgre70427-fig-0003-m.jpg?w=2048&#038;h=2048&#038;fit=clip"
     },
     {
-      "title": "Greetings from India's Himalayan village dotted with 'ghost houses'",
-      "link": "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses",
-      "pubDate": "Wed, 16 Dec 2026 08:58:16 -0500",
-      "source": "NPR News",
-      "category": "News",
-      "thumbnail": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1920x1080!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2Fe0%2Fe6926a97438cbda8ba8ea964246f%2Ffarflungpostcard-ghosthouses.jpg"
+      "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
+      "link": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
+      "pubDate": "Wed, 16 Dec 2026 21:08:26 +0000",
+      "source": "NASA",
+      "category": "Science",
+      "thumbnail": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a015100/a015123/Roman_banner.png?w=2048&#038;h=1246&#038;fit=clip"
     },
     {
-      "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
-      "link": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic",
-      "pubDate": "Wed, 16 Dec 2026 08:00:03 -0500",
-      "source": "NPR News",
-      "category": "News",
-      "thumbnail": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6960x4640+0+0/resize/6960x4640!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffe%2Fe5%2F4f90f29749b6a7ba71f22b230aa1%2Fgettyimages-2296543622.jpg"
-    },
-    {
-      "title": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
-      "link": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
-      "pubDate": "Wed, 16 Dec 2026 07:21:39 -0500",
-      "source": "NPR News",
-      "category": "News",
-      "thumbnail": null
-    },
-    {
-      "title": "What creates a successful entrepreneur? Early work experience may matter more than startup money",
-      "link": "https://www.npr.org/sections/planet-money/2026/12/16/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money",
-      "pubDate": "Wed, 16 Dec 2026 06:00:00 -0500",
-      "source": "NPR News",
-      "category": "News",
-      "thumbnail": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6251x4168+0+0/resize/6251x4168!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6a%2Fad%2F93b6ff644feb8f8710300c8697fd%2Fgettyimages-1312281262.jpg"
-    },
-    {
-      "title": "'Screwed-up situation': Firm tied to Lutnick has secretive, Pentagon-funded customer",
-      "link": "https://www.npr.org/2026/12/16/nx-s1-6050906/rare-earth-lutnick-commerce-mine",
-      "pubDate": "Wed, 16 Dec 2026 05:00:00 -0500",
-      "source": "NPR News",
-      "category": "News",
-      "thumbnail": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8060x5373+0+0/resize/8060x5373!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2c%2F17%2Fcf034ca94f669830b3f203731122%2Fap26344759228710.jpg"
+      "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
+      "link": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
+      "pubDate": "Wed, 16 Dec 2026 18:53:01 +0000",
+      "source": "NASA",
+      "category": "Science",
+      "thumbnail": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a014600/a014606/EIC_NASAandFire_Main_Image.jpg?w=150&#038;h=150&#038;fit=clip"
     },
     {
       "title": "OSIRIS-APEX Sees Earth from a Distance",
@@ -106,28 +130,11 @@
       "thumbnail": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/11499.png?w=2042&#038;h=2048&#038;fit=clip"
     },
     {
-      "title": "Aqua Satellite Eyes Punjab Fires",
-      "link": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
-      "pubDate": "Wed, 16 Dec 2026 05:01:00 +0000",
-      "source": "NASA",
+      "title": "Ancient Peruvians built big to withstand—and benefit from—El Niño",
+      "link": "https://www.science.org/content/article/ancient-peruvians-built-big-withstand-and-benefit-el-niño",
+      "source": "Science (AAAS)",
       "category": "Science",
-      "thumbnail": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/aqua-satellite-eyes-punjab-fires/indiapunjab_amo_20261108.jpg?w=2048&#038;h=1600&#038;fit=clip"
-    },
-    {
-      "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors ",
-      "link": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/",
-      "pubDate": "Wed, 16 Dec 2026 00:30:35 +0000",
-      "source": "NASA",
-      "category": "Science",
-      "thumbnail": "https://www.nasa.gov/wp-content/uploads/2026/12/img-5127.jpeg?w=1536"
-    },
-    {
-      "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
-      "link": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
-      "pubDate": "Tue, 15 Dec 2026 18:21:41 +0000",
-      "source": "NASA",
-      "category": "Science",
-      "thumbnail": "https://www.nasa.gov/wp-content/uploads/2026/12/relocation.jpg?w=1280"
+      "thumbnail": null
     },
     {
       "title": "OpenAI Foundation emerges as a major funder of biomedical research",
@@ -137,8 +144,22 @@
       "thumbnail": null
     },
     {
+      "title": "Human pathogen takes ‘violent’ approach to invading our cellular command centers",
+      "link": "https://www.science.org/content/article/human-pathogen-takes-violent-approach-invading-our-cellular-command-centers",
+      "source": "Science (AAAS)",
+      "category": "Science",
+      "thumbnail": null
+    },
+    {
       "title": "Our favorite online news stories of 2026",
       "link": "https://www.science.org/content/article/our-favorite-online-news-stories-2026",
+      "source": "Science (AAAS)",
+      "category": "Science",
+      "thumbnail": null
+    },
+    {
+      "title": "Cryptographers sound alarm as AI firms limit access to frontier models",
+      "link": "https://www.science.org/content/article/cryptographers-sound-alarm-ai-firms-limit-access-frontier-models",
       "source": "Science (AAAS)",
       "category": "Science",
       "thumbnail": null
@@ -165,23 +186,10 @@
       "thumbnail": null
     },
     {
-      "title": "Evidence that we age in ‘bursts’ may be a statistical illusion",
-      "link": "https://www.science.org/content/article/evidence-we-age-bursts-may-be-statistical-illusion",
-      "source": "Science (AAAS)",
-      "category": "Science",
-      "thumbnail": null
-    },
-    {
-      "title": "Earth’s ancient magnetic field was nearly as strong as today’s",
-      "link": "https://www.science.org/content/article/earth-s-ancient-magnetic-field-was-nearly-strong-today-s",
-      "source": "Science (AAAS)",
-      "category": "Science",
-      "thumbnail": null
-    },
-    {
-      "title": "AI sniffs out hundreds of papers with ‘data’ cooked up by random number generators",
-      "link": "https://www.science.org/content/article/ai-sniffs-out-hundreds-papers-data-cooked-random-number-generators",
-      "source": "Science (AAAS)",
+      "title": "Light from a lonely planet hints at a trio of exomoons ",
+      "link": "https://www.nature.com/articles/d41586-026-04075-y",
+      "pubDate": "2026-12-16T00:00:00.000Z",
+      "source": "Nature",
       "category": "Science",
       "thumbnail": null
     },
@@ -242,16 +250,24 @@
       "thumbnail": null
     },
     {
-      "title": "Superconductors achieve temperature milestone after decades",
-      "link": "https://www.nature.com/articles/d41586-026-04102-y",
-      "pubDate": "2026-12-16T00:00:00.000Z",
-      "source": "Nature",
-      "category": "Science",
+      "title": "Doxycycline and Spironolactone Treatment for Acne and the Microbiome: A Prespecified Substudy of a Randomized Clinical Trial",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43197431/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261216204224&v=2.20.2",
+      "pubDate": "Wed, 16 Dec 2026 06:00:00 -0500",
+      "source": "Pubmed: oral microbiome",
+      "category": "Microbiome",
+      "thumbnail": null
+    },
+    {
+      "title": "Engineered Probiotics: A Novel Strategy to Combat Hand-Foot-and-Mouth Disease",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43197370/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261216204224&v=2.20.2",
+      "pubDate": "Wed, 16 Dec 2026 06:00:00 -0500",
+      "source": "Pubmed: oral microbiome",
+      "category": "Microbiome",
       "thumbnail": null
     },
     {
       "title": "Tumorigenic potential of representative strains of prevalent <em>Clostridioides difficile</em> TcdB subtypes",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43196852/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261216141613&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43196852/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261216204224&v=2.20.2",
       "pubDate": "Wed, 16 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: oral microbiome",
       "category": "Microbiome",
@@ -259,7 +275,7 @@
     },
     {
       "title": "Host cell wall polysaccharides modulate Nanosynbacteria recognition and attachment",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43196680/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261216141613&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43196680/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261216204224&v=2.20.2",
       "pubDate": "Wed, 16 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: oral microbiome",
       "category": "Microbiome",
@@ -267,7 +283,7 @@
     },
     {
       "title": "Novel Multitargeted Tripeptides with Neuroprotective Potential against Alzheimer's Disease",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43196538/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261216141613&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43196538/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261216204224&v=2.20.2",
       "pubDate": "Wed, 16 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: oral microbiome",
       "category": "Microbiome",
@@ -275,7 +291,7 @@
     },
     {
       "title": "Acute-phase oral and gut microbiome signatures associated with stroke etiology and functional outcome in ischemic stroke",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43195982/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261216141613&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43195982/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261216204224&v=2.20.2",
       "pubDate": "Wed, 16 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: oral microbiome",
       "category": "Microbiome",
@@ -283,7 +299,7 @@
     },
     {
       "title": "Health-referenced oral microbiome age deviation is associated with periodontal tissue destruction",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43195970/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261216141613&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43195970/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261216204224&v=2.20.2",
       "pubDate": "Wed, 16 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: oral microbiome",
       "category": "Microbiome",
@@ -291,23 +307,7 @@
     },
     {
       "title": "Oral microbiome-based therapeutics: clinical evidence, translational barriers, and potential systemic implications",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43195956/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261216141613&v=2.20.2",
-      "pubDate": "Wed, 16 Dec 2026 06:00:00 -0500",
-      "source": "Pubmed: oral microbiome",
-      "category": "Microbiome",
-      "thumbnail": null
-    },
-    {
-      "title": "The oral microbiome-metabolome interface: a conceptual framework linking metabolic homeostasis, path-dependent dysbiosis, and metabolic modulator therapies",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43195938/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261216141613&v=2.20.2",
-      "pubDate": "Wed, 16 Dec 2026 06:00:00 -0500",
-      "source": "Pubmed: oral microbiome",
-      "category": "Microbiome",
-      "thumbnail": null
-    },
-    {
-      "title": "Bioimpedance assays of microbiota-derived products affecting epithelial barrier function: from oral and gut interfaces toward the oral-brain axis",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43195604/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261216141613&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43195956/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261216204224&v=2.20.2",
       "pubDate": "Wed, 16 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: oral microbiome",
       "category": "Microbiome",
@@ -315,7 +315,7 @@
     },
     {
       "title": "Effect of Short-term Intranasal Corticosteroid Therapy on Nasal Bacterial Flora in Patients with Allergic Rhinitis: A Prospective Comparative Study",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43185070/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261216141613&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43185070/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261216204224&v=2.20.2",
       "pubDate": "Mon, 14 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: nasal microbiome",
       "category": "Microbiome",
@@ -323,7 +323,7 @@
     },
     {
       "title": "<em>Lactobacillus acidophilus</em> alleviates allergic rhinitis by restoring Th1/Th2 balance and inhibiting mast cell degranulation",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43183492/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261216141613&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43183492/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261216204224&v=2.20.2",
       "pubDate": "Mon, 14 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: nasal microbiome",
       "category": "Microbiome",
@@ -331,7 +331,7 @@
     },
     {
       "title": "Sensory performance and microbial ecology: olfaction and the nasal microbiome in West Papua",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43181687/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261216141613&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43181687/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261216204224&v=2.20.2",
       "pubDate": "Sun, 13 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: nasal microbiome",
       "category": "Microbiome",
@@ -339,7 +339,7 @@
     },
     {
       "title": "Integrated analysis of the nasal microbiome and host transcriptome uncovers host-microbe associations across asthma and asthma medications",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43178260/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261216141613&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43178260/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261216204224&v=2.20.2",
       "pubDate": "Sat, 12 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: nasal microbiome",
       "category": "Microbiome",
@@ -347,7 +347,7 @@
     },
     {
       "title": "Associations of Lactobacillus helveticus PP0208 and Its Derivatives with Allergic Rhinitis-Related Phenotypes, Immune Parameters, and Gut Microbiota in OVA-Challenged Mice",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43176032/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261216141613&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43176032/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261216204224&v=2.20.2",
       "pubDate": "Sat, 12 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: nasal microbiome",
       "category": "Microbiome",
@@ -355,7 +355,7 @@
     },
     {
       "title": "Examining the Obesity-Chronic Rhinosinusitis Axis: Associations, Mechanisms, and Impact of Weight Loss",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43175130/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261216141613&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43175130/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261216204224&v=2.20.2",
       "pubDate": "Sat, 12 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: nasal microbiome",
       "category": "Microbiome",
@@ -363,7 +363,7 @@
     },
     {
       "title": "Northern elephant seal gammaherpesviruses and anelloviruses share an evolutionary history with other phocid and otariid viruses",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43171945/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261216141613&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43171945/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261216204224&v=2.20.2",
       "pubDate": "Fri, 11 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: nasal microbiome",
       "category": "Microbiome",
@@ -371,9 +371,33 @@
     },
     {
       "title": "The Sinonasal-Brain Axis in Aging: Associations of Olfactory Dysfunction, Nasal Microbiome, and Sinonasal Function with Cognitive and Neuropsychiatric Outcomes: A Narrative Review",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43170625/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261216141613&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43170625/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261216204224&v=2.20.2",
       "pubDate": "Fri, 11 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: nasal microbiome",
+      "category": "Microbiome",
+      "thumbnail": null
+    },
+    {
+      "title": "<i>MUC19</i> is a genetic factor for severe COVID-19 in individuals of East Asian ancestry",
+      "link": "https://www.nature.com/articles/s41564-026-02515-z",
+      "pubDate": "2026-12-16T00:00:00.000Z",
+      "source": "Nature Microbiology",
+      "category": "Microbiome",
+      "thumbnail": null
+    },
+    {
+      "title": "Light history drives accumulation of heritable energy stores that enhance diatom growth",
+      "link": "https://www.nature.com/articles/s41564-026-02558-2",
+      "pubDate": "2026-12-16T00:00:00.000Z",
+      "source": "Nature Microbiology",
+      "category": "Microbiome",
+      "thumbnail": null
+    },
+    {
+      "title": "An uncultivated Rickettsiales is implicated in diatom mortality and nitrogen siphoning",
+      "link": "https://www.nature.com/articles/s41564-026-02553-7",
+      "pubDate": "2026-12-16T00:00:00.000Z",
+      "source": "Nature Microbiology",
       "category": "Microbiome",
       "thumbnail": null
     },
@@ -416,42 +440,11 @@
       "source": "Nature Microbiology",
       "category": "Microbiome",
       "thumbnail": null
-    },
-    {
-      "title": "Temperature-sensitive <i>N</i><sup>6</sup>-methyladenosine interactions prime the malaria parasite for transmission",
-      "link": "https://www.nature.com/articles/s41564-026-02516-y",
-      "pubDate": "2026-11-25T00:00:00.000Z",
-      "source": "Nature Microbiology",
-      "category": "Microbiome",
-      "thumbnail": null
-    },
-    {
-      "title": "Sources and drivers of antibiotic resistance genes across rivers and lakes",
-      "link": "https://www.nature.com/articles/s41564-026-02545-7",
-      "pubDate": "2026-11-25T00:00:00.000Z",
-      "source": "Nature Microbiology",
-      "category": "Microbiome",
-      "thumbnail": null
-    },
-    {
-      "title": "<i>Mycobacterium tuberculosis</i> calls the cough",
-      "link": "https://www.nature.com/articles/s41564-026-02546-6",
-      "pubDate": "2026-11-24T00:00:00.000Z",
-      "source": "Nature Microbiology",
-      "category": "Microbiome",
-      "thumbnail": null
     }
   ],
   "weather": {
     "location": "Madison, WI",
     "periods": [
-      {
-        "name": "This Afternoon",
-        "temperature": 33,
-        "temperatureUnit": "F",
-        "shortForecast": "Partly Sunny",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
-      },
       {
         "name": "Tonight",
         "temperature": 27,
@@ -472,6 +465,13 @@
         "temperatureUnit": "F",
         "shortForecast": "Slight Chance Snow Showers then Mostly Cloudy",
         "icon": "https://api.weather.gov/icons/land/night/snow/bkn?size=medium"
+      },
+      {
+        "name": "Friday",
+        "temperature": 33,
+        "temperatureUnit": "F",
+        "shortForecast": "Mostly Sunny",
+        "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
       }
     ]
   }
