@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T17:35:21.145Z",
+  "generatedAt": "2026-12-18T21:35:08.617Z",
   "items": [
     {
       "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
@@ -66,12 +66,36 @@
       "thumbnail": null
     },
     {
+      "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies ",
+      "link": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+      "pubDate": "Fri, 18 Dec 2026 20:21:49 +0000",
+      "source": "NASA",
+      "category": "Science",
+      "thumbnail": "https://www.nasa.gov/wp-content/uploads/2026/12/f-c6767.jpg?w=2048"
+    },
+    {
+      "title": "NASA Takes Quantum Communications to Skies",
+      "link": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+      "pubDate": "Fri, 18 Dec 2026 19:22:10 +0000",
+      "source": "NASA",
+      "category": "Science",
+      "thumbnail": "https://www.nasa.gov/wp-content/uploads/2026/12/grc-2026-c-06732.jpg?w=2048"
+    },
+    {
       "title": "Space Station Festivities",
       "link": "https://www.nasa.gov/image-article/space-station-festivities/",
       "pubDate": "Fri, 18 Dec 2026 17:10:13 +0000",
       "source": "NASA",
       "category": "Science",
       "thumbnail": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg?w=2048"
+    },
+    {
+      "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+      "link": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+      "pubDate": "Fri, 18 Dec 2026 16:56:28 +0000",
+      "source": "NASA",
+      "category": "Science",
+      "thumbnail": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/dragonfly/DraGNS_Install.jpg?w=2048&#038;h=2048&#038;fit=clip"
     },
     {
       "title": "EIC: Earth Science Technology Office",
@@ -106,28 +130,25 @@
       "thumbnail": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-greschik.png?w=820"
     },
     {
-      "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
-      "link": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/",
-      "pubDate": "Fri, 18 Dec 2026 15:23:15 +0000",
-      "source": "NASA",
+      "title": "Researchers gave this AI a fifth grade education. Could it learn to pass eighth grade tests?",
+      "link": "https://www.science.org/content/article/researchers-gave-ai-fifth-grade-education-could-it-learn-pass-eighth-grade-tests",
+      "source": "Science (AAAS)",
       "category": "Science",
-      "thumbnail": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-zha-1.png?w=1898"
+      "thumbnail": null
     },
     {
-      "title": "LEAP: Legged Exploration Across the Plume",
-      "link": "https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/",
-      "pubDate": "Fri, 18 Dec 2026 15:22:51 +0000",
-      "source": "NASA",
+      "title": "‘Giant experiment’ will give endangered fish new migration route through massive sea wall",
+      "link": "https://www.science.org/content/article/giant-experiment-will-give-endangered-fish-new-migration-route-through-massive-sea-wall",
+      "source": "Science (AAAS)",
       "category": "Science",
-      "thumbnail": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-yim.png?w=1317"
+      "thumbnail": null
     },
     {
-      "title": "A Revolutionary Approach to Interplanetary Space Travel: A Multi-use Physiologic Suite for Studying Torpor in Animals for Space-health in Humans [STASH]",
-      "link": "https://www.nasa.gov/directorates/stmd/niac/a-revolutionary-approach-to-interplanetary-space-travel-a-multi-use-physiologic-suite-for-studying-torpor-in-animals-for-space-health-in-humans-stash/",
-      "pubDate": "Fri, 18 Dec 2026 15:22:33 +0000",
-      "source": "NASA",
+      "title": "PET scans can detect ‘zombie’ cells linked to aging and cancer",
+      "link": "https://www.science.org/content/article/pet-scans-can-detect-zombie-cells-linked-aging-and-cancer",
+      "source": "Science (AAAS)",
       "category": "Science",
-      "thumbnail": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-sprenger.png?w=991"
+      "thumbnail": null
     },
     {
       "title": "New brain-stimulation approach could create richer visual experiences for blind people",
@@ -165,29 +186,24 @@
       "thumbnail": null
     },
     {
-      "title": "Ancient Peruvians built big to withstand—and benefit from—El Niño",
-      "link": "https://www.science.org/content/article/ancient-peruvians-built-big-withstand-and-benefit-el-niño",
-      "source": "Science (AAAS)",
-      "category": "Science",
-      "thumbnail": null
-    },
-    {
-      "title": "OpenAI Foundation emerges as a major funder of biomedical research",
-      "link": "https://www.science.org/content/article/openai-foundation-emerges-major-funder-biomedical-research",
-      "source": "Science (AAAS)",
-      "category": "Science",
-      "thumbnail": null
-    },
-    {
-      "title": "Human pathogen takes ‘violent’ approach to invading our cellular command centers",
-      "link": "https://www.science.org/content/article/human-pathogen-takes-violent-approach-invading-our-cellular-command-centers",
-      "source": "Science (AAAS)",
+      "title": "Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
+      "link": "https://www.nature.com/articles/s41586-026-11216-w",
+      "pubDate": "2026-12-18T00:00:00.000Z",
+      "source": "Nature",
       "category": "Science",
       "thumbnail": null
     },
     {
       "title": "Magical leaves and dug-up poetry: Books in brief",
       "link": "https://www.nature.com/articles/d41586-026-04046-3",
+      "pubDate": "2026-12-18T00:00:00.000Z",
+      "source": "Nature",
+      "category": "Science",
+      "thumbnail": null
+    },
+    {
+      "title": "Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene",
+      "link": "https://www.nature.com/articles/s41586-026-11410-w",
       "pubDate": "2026-12-18T00:00:00.000Z",
       "source": "Nature",
       "category": "Science",
@@ -210,6 +226,14 @@
       "thumbnail": null
     },
     {
+      "title": "The setbacks that catapulted these 14 scientists to career success",
+      "link": "https://www.nature.com/articles/d41586-026-04073-0",
+      "pubDate": "2026-12-18T00:00:00.000Z",
+      "source": "Nature",
+      "category": "Science",
+      "thumbnail": null
+    },
+    {
       "title": "Developing your grant-proposal playbook",
       "link": "https://www.nature.com/articles/d41586-026-03778-6",
       "pubDate": "2026-12-18T00:00:00.000Z",
@@ -226,32 +250,8 @@
       "thumbnail": null
     },
     {
-      "title": "The super El Niño is spurring an ‘unprecedented’ surge of CO<sub>2</sub> in Earth’s atmosphere",
-      "link": "https://www.nature.com/articles/d41586-026-04094-9",
-      "pubDate": "2026-12-18T00:00:00.000Z",
-      "source": "Nature",
-      "category": "Science",
-      "thumbnail": null
-    },
-    {
-      "title": "Five AI discoveries from the world’s biggest machine-learning conference",
-      "link": "https://www.nature.com/articles/d41586-026-04106-8",
-      "pubDate": "2026-12-18T00:00:00.000Z",
-      "source": "Nature",
-      "category": "Science",
-      "thumbnail": null
-    },
-    {
-      "title": "Speed up retractions — or slow down publication",
-      "link": "https://www.nature.com/articles/d41586-026-04144-2",
-      "pubDate": "2026-12-18T00:00:00.000Z",
-      "source": "Nature",
-      "category": "Science",
-      "thumbnail": null
-    },
-    {
       "title": "Ferroptosis in oral cancer: Molecular mechanisms and therapeutic translation (Review)",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43209140/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261218123520&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43209140/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261218163507&v=2.20.2",
       "pubDate": "Fri, 18 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: oral microbiome",
       "category": "Microbiome",
@@ -259,7 +259,7 @@
     },
     {
       "title": "Changes in the microbiome of the trophosome of Lamellibrachia satsuma induced by rearing",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43208617/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261218123520&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43208617/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261218163507&v=2.20.2",
       "pubDate": "Fri, 18 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: oral microbiome",
       "category": "Microbiome",
@@ -267,7 +267,7 @@
     },
     {
       "title": "Oral and oropharyngeal bacterial microbiota in children with obstructive mouth breathing: a pilot cross-sectional study",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43206902/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261218123520&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43206902/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261218163507&v=2.20.2",
       "pubDate": "Thu, 17 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: oral microbiome",
       "category": "Microbiome",
@@ -275,7 +275,7 @@
     },
     {
       "title": "Oral microbiome diversity in early childhood and its associations with perinatal and postnatal factors within a randomized, placebo-controlled trial",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43206361/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261218123520&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43206361/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261218163507&v=2.20.2",
       "pubDate": "Thu, 17 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: oral microbiome",
       "category": "Microbiome",
@@ -283,7 +283,7 @@
     },
     {
       "title": "Animal-Derived Bioactives for Hyperuricemia Management: Classification, Mechanisms, Evidence, and Translational Potential for Functional Foods",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43206159/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261218123520&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43206159/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261218163507&v=2.20.2",
       "pubDate": "Thu, 17 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: oral microbiome",
       "category": "Microbiome",
@@ -291,7 +291,7 @@
     },
     {
       "title": "Prospective longitudinal evaluation of sarcopenia, quality of life and gut microbiome changes in moderately severe and severe acute pancreatitis: protocol for the SARCOPANC multicentre prospective cohort study in the UK",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43205958/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261218123520&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43205958/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261218163507&v=2.20.2",
       "pubDate": "Thu, 17 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: oral microbiome",
       "category": "Microbiome",
@@ -299,7 +299,7 @@
     },
     {
       "title": "Noninvasive detection of gastric cancer using tongue imaging and tongue-coating microbial biomarkers",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43205724/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261218123520&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43205724/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261218163507&v=2.20.2",
       "pubDate": "Thu, 17 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: oral microbiome",
       "category": "Microbiome",
@@ -307,7 +307,7 @@
     },
     {
       "title": "Modulation of the vaginal microbiota: Pre-, pro- or postbiotics? Myth and facts",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43205283/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261218123520&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43205283/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261218163507&v=2.20.2",
       "pubDate": "Thu, 17 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: oral microbiome",
       "category": "Microbiome",
@@ -315,7 +315,7 @@
     },
     {
       "title": "Oral and oropharyngeal bacterial microbiota in children with obstructive mouth breathing: a pilot cross-sectional study",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43206902/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261218123520&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43206902/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261218163507&v=2.20.2",
       "pubDate": "Thu, 17 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: nasal microbiome",
       "category": "Microbiome",
@@ -323,7 +323,7 @@
     },
     {
       "title": "Microbial community succession, changes in aroma compounds, and the application potential of indigenous yeast during spontaneous chardonnay fermentation",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43193056/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261218123520&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43193056/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261218163507&v=2.20.2",
       "pubDate": "Tue, 15 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: nasal microbiome",
       "category": "Microbiome",
@@ -331,7 +331,7 @@
     },
     {
       "title": "Effect of Short-term Intranasal Corticosteroid Therapy on Nasal Bacterial Flora in Patients with Allergic Rhinitis: A Prospective Comparative Study",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43185070/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261218123520&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43185070/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261218163507&v=2.20.2",
       "pubDate": "Mon, 14 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: nasal microbiome",
       "category": "Microbiome",
@@ -339,7 +339,7 @@
     },
     {
       "title": "<em>Lactobacillus acidophilus</em> alleviates allergic rhinitis by restoring Th1/Th2 balance and inhibiting mast cell degranulation",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43183492/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261218123520&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43183492/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261218163507&v=2.20.2",
       "pubDate": "Mon, 14 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: nasal microbiome",
       "category": "Microbiome",
@@ -347,7 +347,7 @@
     },
     {
       "title": "Sensory performance and microbial ecology: olfaction and the nasal microbiome in West Papua",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43181687/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261218123520&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43181687/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261218163507&v=2.20.2",
       "pubDate": "Sun, 13 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: nasal microbiome",
       "category": "Microbiome",
@@ -355,7 +355,7 @@
     },
     {
       "title": "Integrated analysis of the nasal microbiome and host transcriptome uncovers host-microbe associations across asthma and asthma medications",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43178260/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261218123520&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43178260/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261218163507&v=2.20.2",
       "pubDate": "Sat, 12 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: nasal microbiome",
       "category": "Microbiome",
@@ -363,7 +363,7 @@
     },
     {
       "title": "Associations of Lactobacillus helveticus PP0208 and Its Derivatives with Allergic Rhinitis-Related Phenotypes, Immune Parameters, and Gut Microbiota in OVA-Challenged Mice",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43176032/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261218123520&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43176032/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261218163507&v=2.20.2",
       "pubDate": "Sat, 12 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: nasal microbiome",
       "category": "Microbiome",
@@ -371,7 +371,7 @@
     },
     {
       "title": "Examining the Obesity-Chronic Rhinosinusitis Axis: Associations, Mechanisms, and Impact of Weight Loss",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43175130/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261218123520&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43175130/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261218163507&v=2.20.2",
       "pubDate": "Sat, 12 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: nasal microbiome",
       "category": "Microbiome",
@@ -446,7 +446,7 @@
     "location": "Madison, WI",
     "periods": [
       {
-        "name": "Today",
+        "name": "This Afternoon",
         "temperature": 30,
         "temperatureUnit": "F",
         "shortForecast": "Sunny",
@@ -454,24 +454,24 @@
       },
       {
         "name": "Tonight",
-        "temperature": 18,
+        "temperature": 16,
         "temperatureUnit": "F",
         "shortForecast": "Partly Cloudy",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
       },
       {
         "name": "Saturday",
-        "temperature": 38,
+        "temperature": 37,
         "temperatureUnit": "F",
-        "shortForecast": "Mostly Cloudy then Chance Snow Showers",
+        "shortForecast": "Mostly Cloudy then Slight Chance Light Snow",
         "icon": "https://api.weather.gov/icons/land/day/bkn/snow,30?size=medium"
       },
       {
         "name": "Saturday Night",
-        "temperature": 31,
+        "temperature": 29,
         "temperatureUnit": "F",
-        "shortForecast": "Slight Chance Rain And Snow Showers then Partly Cloudy",
-        "icon": "https://api.weather.gov/icons/land/night/snow,20/sct?size=medium"
+        "shortForecast": "Partly Cloudy",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
       }
     ]
   }
