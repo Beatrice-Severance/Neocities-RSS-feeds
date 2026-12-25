@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-25T01:04:08.755Z",
+  "generatedAt": "2026-12-25T09:52:57.546Z",
   "items": [
+    {
+      "title": "California encourages Colorado River states to follow its lead",
+      "link": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis",
+      "pubDate": "Fri, 25 Dec 2026 00:01:00 -0500",
+      "source": "NPR News",
+      "category": "News",
+      "thumbnail": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F63%2F4e0370bf4909aae6f31cdff14add%2Fap22346694223115.jpg"
+    },
     {
       "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
       "link": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
@@ -58,12 +66,12 @@
       "thumbnail": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3024x2016+0+0/resize/3024x2016!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb8%2Ffb%2F2fa7af8c4b5bb457cb3fd7983dee%2Fgettyimages-2212133393.jpg"
     },
     {
-      "title": "Remembering Frankie Valli, the falsetto-voiced frontman of The Four Seasons",
-      "link": "https://www.npr.org/2026/12/24/nx-s1-6088794/remembering-frankie-valli-the-falsetto-voiced-frontman-of-the-four-seasons",
-      "pubDate": "Thu, 24 Dec 2026 05:00:00 -0500",
-      "source": "NPR News",
-      "category": "News",
-      "thumbnail": null
+      "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+      "pubDate": "Fri, 25 Dec 2026 05:05:00 +0000",
+      "source": "NASA",
+      "category": "Science",
+      "thumbnail": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864&#038;h=627&#038;fit=clip"
     },
     {
       "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
@@ -120,14 +128,6 @@
       "source": "NASA",
       "category": "Science",
       "thumbnail": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/snr_g1562_57_original.png?w=2048&#038;h=1737&#038;fit=clip"
-    },
-    {
-      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
-      "link": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
-      "pubDate": "Tue, 22 Dec 2026 22:28:49 +0000",
-      "source": "NASA",
-      "category": "Science",
-      "thumbnail": "https://images-assets.nasa.gov/image/KSC-20261026-PH-FMX01_0018/KSC-20261026-PH-FMX01_0018~large.jpg?w=1920&amp;h=1280&amp;fit=clip&amp;crop=faces%2Cfocalpoint"
     },
     {
       "title": "AI medical advice can turn dangerous when patients push back",
@@ -250,8 +250,40 @@
       "thumbnail": null
     },
     {
+      "title": "Taurine alleviates type 2 diabetes in db/db mice with gut microbiota remodeling and attenuated oxidative and inflammatory stress",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43240762/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261225045256&v=2.20.2",
+      "pubDate": "Thu, 24 Dec 2026 06:00:00 -0500",
+      "source": "Pubmed: oral microbiome",
+      "category": "Microbiome",
+      "thumbnail": null
+    },
+    {
+      "title": "Mannose-modified hyaluronic acid Engineered Zein nanoparticles loading 5-aminosalicylic acid for Ulcerative Colitis Dual Targeting Treatment",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43240613/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261225045256&v=2.20.2",
+      "pubDate": "Thu, 24 Dec 2026 06:00:00 -0500",
+      "source": "Pubmed: oral microbiome",
+      "category": "Microbiome",
+      "thumbnail": null
+    },
+    {
+      "title": "Antibiotic-guided culturomics identifies a metformin-associated Limosilactobacillus reuteri isolate",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43240382/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261225045256&v=2.20.2",
+      "pubDate": "Thu, 24 Dec 2026 06:00:00 -0500",
+      "source": "Pubmed: oral microbiome",
+      "category": "Microbiome",
+      "thumbnail": null
+    },
+    {
+      "title": "Antibiotic exposure and vaccine immunogenicity in humans: A systematic review",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43240318/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261225045256&v=2.20.2",
+      "pubDate": "Thu, 24 Dec 2026 06:00:00 -0500",
+      "source": "Pubmed: oral microbiome",
+      "category": "Microbiome",
+      "thumbnail": null
+    },
+    {
       "title": "Bone Replacement Grafts in Periodontal Regeneration: Biologically Active Materials or Space-Maintaining Scaffolds? A Critical Narrative Review",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43237753/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261224200407&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43237753/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261225045256&v=2.20.2",
       "pubDate": "Thu, 24 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: oral microbiome",
       "category": "Microbiome",
@@ -259,7 +291,7 @@
     },
     {
       "title": "Periodontal Disease Severity, Frailty, and Oral Microbiome Diversity Among Adults Aged 50-69 Years: A Cross-Sectional NHANES 2009-2012 Study",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43237717/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261224200407&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43237717/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261225045256&v=2.20.2",
       "pubDate": "Thu, 24 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: oral microbiome",
       "category": "Microbiome",
@@ -267,7 +299,7 @@
     },
     {
       "title": "Chitosan-selenium Attenuates High-fat Diet-induced Metabolic Dysfunction-associated Steatotic Liver Disease in Mice in Association with Changes in Gut Microbiota and Butyrate",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43237274/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261224200407&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43237274/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261225045256&v=2.20.2",
       "pubDate": "Thu, 24 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: oral microbiome",
       "category": "Microbiome",
@@ -275,47 +307,15 @@
     },
     {
       "title": "Oral and gastric microbial features for the diagnosis of gastric cancer and precancerous lesions: a systematic review and diagnostic test accuracy meta-analysis",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43236710/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261224200407&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43236710/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261225045256&v=2.20.2",
       "pubDate": "Thu, 24 Dec 2026 06:00:00 -0500",
-      "source": "Pubmed: oral microbiome",
-      "category": "Microbiome",
-      "thumbnail": null
-    },
-    {
-      "title": "Anatomical habitat and spouse-associated microbiome similarity in couples discordant for type 2 diabetes: an exploratory multi-site shotgun metagenomic study",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43236247/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261224200407&v=2.20.2",
-      "pubDate": "Thu, 24 Dec 2026 06:00:00 -0500",
-      "source": "Pubmed: oral microbiome",
-      "category": "Microbiome",
-      "thumbnail": null
-    },
-    {
-      "title": "Pediococcus acidilactici SY23 Ameliorates Experimental Osteoarthritis and Modulates Gut Microbiota across Mouse Models",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43235858/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261224200407&v=2.20.2",
-      "pubDate": "Thu, 24 Dec 2026 06:00:00 -0500",
-      "source": "Pubmed: oral microbiome",
-      "category": "Microbiome",
-      "thumbnail": null
-    },
-    {
-      "title": "Reprogramming the periodontal microenvironment: MOF-hydrogel composites as emerging platforms for periodontitis therapy",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43235411/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261224200407&v=2.20.2",
-      "pubDate": "Wed, 23 Dec 2026 06:00:00 -0500",
-      "source": "Pubmed: oral microbiome",
-      "category": "Microbiome",
-      "thumbnail": null
-    },
-    {
-      "title": "Gut microbiota as a participant: oral melatonin links to ferroptosis to rescue Alzheimer's disease brain and colon in iron overload",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43235058/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1xgjY15FSEnC07BaULFQh2U5FrZpgOyyAb5kFIN6NLMTzKE9D7&fc=20260924135222&ff=20261224200407&v=2.20.2",
-      "pubDate": "Wed, 23 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: oral microbiome",
       "category": "Microbiome",
       "thumbnail": null
     },
     {
       "title": "Birth by C-section and the taxonomic and inferred functional profile of the early-life upper respiratory tract and gut microbiome: results from the ECHO cohort",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43233910/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261224200407&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43233910/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261225045256&v=2.20.2",
       "pubDate": "Wed, 23 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: nasal microbiome",
       "category": "Microbiome",
@@ -323,7 +323,7 @@
     },
     {
       "title": "Perinatal exposures and upper respiratory tract microbiome composition are associated with age at first acute otitis media episode",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43231140/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261224200407&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43231140/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261225045256&v=2.20.2",
       "pubDate": "Wed, 23 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: nasal microbiome",
       "category": "Microbiome",
@@ -331,7 +331,7 @@
     },
     {
       "title": "Individual bacterial taxa drive colonization resistance to methicillin-resistant Staphylococcus aureus in human nasal microbiome samples",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43231131/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261224200407&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43231131/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261225045256&v=2.20.2",
       "pubDate": "Wed, 23 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: nasal microbiome",
       "category": "Microbiome",
@@ -339,7 +339,7 @@
     },
     {
       "title": "Systematic Review From Eubiosis to Inflammatory Dysbiosis: A Systematic Review of Lung Microbiota Transitions in Asthma and Chronic Obstructive Pulmonary Disease",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43230798/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261224200407&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43230798/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261225045256&v=2.20.2",
       "pubDate": "Wed, 23 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: nasal microbiome",
       "category": "Microbiome",
@@ -347,7 +347,7 @@
     },
     {
       "title": "The Effects of Microplastics and Nanoplastics (MNPs) on Chronic Airway Inflammation",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43230092/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261224200407&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43230092/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261225045256&v=2.20.2",
       "pubDate": "Wed, 23 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: nasal microbiome",
       "category": "Microbiome",
@@ -355,7 +355,7 @@
     },
     {
       "title": "Beyond Nasal Mimicry: Ectopic Olfactory Receptor Physiology as a Design Principle for Bioelectronic Sensing",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43227587/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261224200407&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43227587/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261225045256&v=2.20.2",
       "pubDate": "Tue, 22 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: nasal microbiome",
       "category": "Microbiome",
@@ -363,7 +363,7 @@
     },
     {
       "title": "Canadian guidelines for post-COVID-19 condition: primary prevention",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43223604/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261224200407&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43223604/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261225045256&v=2.20.2",
       "pubDate": "Mon, 21 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: nasal microbiome",
       "category": "Microbiome",
@@ -371,7 +371,7 @@
     },
     {
       "title": "Oral and oropharyngeal bacterial microbiota in children with obstructive mouth breathing: a pilot cross-sectional study",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43206902/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261224200407&v=2.20.2",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43206902/?utm_source=Chrome&utm_medium=rss&utm_campaign=pubmed-2&utm_content=1B3BG_B5Yy79c68TabKweCbPlvEwdz2zMztFNX-8-CFaXpZA8_&fc=20260924135834&ff=20261225045256&v=2.20.2",
       "pubDate": "Thu, 17 Dec 2026 06:00:00 -0500",
       "source": "Pubmed: nasal microbiome",
       "category": "Microbiome",
@@ -446,11 +446,11 @@
     "location": "Madison, WI",
     "periods": [
       {
-        "name": "Tonight",
+        "name": "Overnight",
         "temperature": 15,
         "temperatureUnit": "F",
-        "shortForecast": "Scattered Snow Showers then Mostly Cloudy",
-        "icon": "https://api.weather.gov/icons/land/night/snow,40/bkn?size=medium"
+        "shortForecast": "Partly Cloudy",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
       },
       {
         "name": "Christmas Day",
@@ -464,11 +464,11 @@
         "temperature": 29,
         "temperatureUnit": "F",
         "shortForecast": "Mostly Cloudy",
-        "icon": "https://api.weather.gov/icons/land/night/wind_bkn?size=medium"
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
         "name": "Saturday",
-        "temperature": 39,
+        "temperature": 40,
         "temperatureUnit": "F",
         "shortForecast": "Mostly Cloudy",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
